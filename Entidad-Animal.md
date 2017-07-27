@@ -8,7 +8,7 @@
 
 
 
- - [Crear _photoAlbum_ a Animal](#uc-crear-photoAlbum-a-animal)
+ - [Crear _photoAlbum_ a Animal](#user-content-uc-crear-photoalbum-a-animal)
  - [Editar _photoAlbum_ a Animal](#uc-editar-photoAlbum-a-animal)
  - [Eliminar _photoAlbum_ a Animal](#uc-eliminar-photoAlbum-a-animal)
  - [Listar _photoAlbum_ a Animal](#uc-listar-photoAlbum-a-animal)
