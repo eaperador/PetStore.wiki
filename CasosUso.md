@@ -1,7 +1,7 @@
 # Lista de entidades
--  [Entidad Animal](entidadAnimal)
--  [Entidad Specie](entidadEspecie)
--  [Entidad Breed](entidadRaza)
--  [Entidad PhotoAlbum](entidadFotos)
+-  [Entidad Animal](Entidad Animal)
+-  [Entidad Specie](Entidad Especie)
+-  [Entidad Breed](Entidad Raza)
+-  [Entidad PhotoAlbum](Entidad Fotos)
 
 [Volver arriba](#lista-de-entidades)
