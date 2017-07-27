@@ -1,8 +1,8 @@
 ## Entidad Specie - Casos de Uso
- - [Crear specie](#uc-crear-specie)
- - [Consultar specie](#uc-consultar-specie)
- - [Editar specie](#uc-editar-specie)
- - [Eliminar specie](#uc-eliminar-specie)
+ - [Crear specie](#user-content-uc-crear-specie)
+ - [Consultar specie](#user-content-uc-consultar-specie)
+ - [Editar specie](#user-content-uc-editar-specie)
+ - [Eliminar specie](#user-content-uc-eliminar-specie)
 
 
 
