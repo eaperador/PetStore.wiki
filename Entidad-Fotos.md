@@ -1,8 +1,8 @@
 ## Entidad PhotoAlbum - Casos de Uso
- - [Crear photoalbum](#uc-crear-photoalbum)
- - [Consultar photoalbum](#uc-consultar-photoalbum)
- - [Editar photoalbum](#uc-editar-photoalbum)
- - [Eliminar photoalbum](#uc-eliminar-photoalbum)
+ - [Crear photoalbum](#user-content-uc-crear-photoalbum)
+ - [Consultar photoalbum](#user-content-uc-consultar-photoalbum)
+ - [Editar photoalbum](#user-content-uc-editar-photoalbum)
+ - [Eliminar photoalbum](#user-content-uc-eliminar-photoalbum)
 
 
 
