@@ -1,17 +1,17 @@
 ## Entidad Animal - Casos de Uso
- - [Crear animal](#uc-crear-animal)
- - [Consultar animal](#uc-consultar-animal)
- - [Editar animal](#uc-editar-animal)
- - [Eliminar animal](#uc-eliminar-animal)
+ - [Crear animal](#user-content-uc-crear-animal)
+ - [Consultar animal](#user-content-uc-consultar-animal)
+ - [Editar animal](#user-content-uc-editar-animal)
+ - [Eliminar animal](#user-content-uc-eliminar-animal)
 
 
 
 
 
  - [Crear _photoAlbum_ a Animal](#user-content-uc-crear-photoalbum-a-animal)
- - [Editar _photoAlbum_ a Animal](#uc-editar-photoAlbum-a-animal)
- - [Eliminar _photoAlbum_ a Animal](#uc-eliminar-photoAlbum-a-animal)
- - [Listar _photoAlbum_ a Animal](#uc-listar-photoAlbum-a-animal)
+ - [Editar _photoAlbum_ a Animal](#user-content-uc-editar-photoAlbum-a-animal)
+ - [Eliminar _photoAlbum_ a Animal](#user-content-uc-eliminar-photoAlbum-a-animal)
+ - [Listar _photoAlbum_ a Animal](#user-content-uc-listar-photoAlbum-a-animal)
 
 
 
