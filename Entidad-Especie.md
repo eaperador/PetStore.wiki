@@ -56,10 +56,25 @@
 |Postcondici&oacute;n:|  |
 |Caminos de excepci&oacute;n ||
 
-### UC Eliminar specie
+### UC Consultar specie
 | Item | Descripci&oacute;n |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R003 |
+|Nombre caso de uso:| Consultar Specie |
+|Autor: | @Generated |
+|Actor:| Visitante |
+|Resumen:| El actor consulta Specie en la aplicaci&oacute;n. |
+|Precondici&oacute;n: | |
+|Curso b&aacute;sico de eventos:| 1. El actor ingresa a la aplicaci&oacute;n.|
+|                        | 2. El actor selecciona la opci&oacute;n de listar Specie.|
+|                        | 3. La aplicaci&oacute;n muestra la informaci&oacute;n de Specie.|
+|Postcondici&oacute;n:|  |
+|Caminos de excepci&oacute;n ||
+
+### UC Eliminar specie
+| Item | Descripci&oacute;n |
+|----------------------|-------------------------------------------|
+|Id caso de uso:| R004 |
 |Nombre caso de uso:| Eliminar Specie |
 |Autor: | @Generated |
 |Actor:| Administrador |
