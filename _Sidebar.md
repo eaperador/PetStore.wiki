@@ -1,6 +1,6 @@
 # PetStore
 
-* [Diagrama de clases conceptual](diagrama_de_clases_conceptual)
+* [Diagrama de clases conceptual](Diagrama-de-clases-conceptual)
 * [Casos de Uso](CasosUso)
 * [Entidad Animal](Entidad-Animal)
 * [Entidad Specie](Entidad-Especie)
