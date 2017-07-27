@@ -56,10 +56,25 @@
 |Postcondici&oacute;n:|  |
 |Caminos de excepci&oacute;n ||
 
-### UC Eliminar photoalbum
+### UC Consultar photoalbum
 | Item | Descripci&oacute;n |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R003 |
+|Nombre caso de uso:| Consultar PhotoAlbum |
+|Autor: | @Generated |
+|Actor:| Visitante |
+|Resumen:| El actor consulta PhotoAlbum en la aplicaci&oacute;n. |
+|Precondici&oacute;n: | |
+|Curso b&aacute;sico de eventos:| 1. El actor ingresa a la aplicaci&oacute;n.|
+|                        | 2. El actor selecciona la opci&oacute;n de listar PhotoAlbum.|
+|                        | 3. La aplicaci&oacute;n muestra la informaci&oacute;n de PhotoAlbum.|
+|Postcondici&oacute;n:|  |
+|Caminos de excepci&oacute;n ||
+
+### UC Eliminar photoalbum
+| Item | Descripci&oacute;n |
+|----------------------|-------------------------------------------|
+|Id caso de uso:| R004 |
 |Nombre caso de uso:| Eliminar PhotoAlbum |
 |Autor: | @Generated |
 |Actor:| Administrador |
