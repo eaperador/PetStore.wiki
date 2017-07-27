@@ -65,10 +65,25 @@
 |Postcondici&oacute;n:|  |
 |Caminos de excepci&oacute;n ||
 
-### UC Eliminar animal
+### UC Consultar animal
 | Item | Descripci&oacute;n |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R003 |
+|Nombre caso de uso:| Consultar Animal |
+|Autor: | @Generated |
+|Actor:| Visitante |
+|Resumen:| El actor consulta Animal en la aplicaci&oacute;n. |
+|Precondici&oacute;n: | |
+|Curso b&aacute;sico de eventos:| 1. El actor ingresa a la aplicaci&oacute;n.|
+|                        | 2. El actor selecciona la opci&oacute;n de listar Animal.|
+|                        | 3. La aplicaci&oacute;n muestra la informaci&oacute;n de Animal.|
+|Postcondici&oacute;n:|  |
+|Caminos de excepci&oacute;n ||
+
+### UC Eliminar animal
+| Item | Descripci&oacute;n |
+|----------------------|-------------------------------------------|
+|Id caso de uso:| R004 |
 |Nombre caso de uso:| Eliminar Animal |
 |Autor: | @Generated |
 |Actor:| Administrador |
@@ -152,7 +167,20 @@
 |Postcondici&oacute;n:|  |
 |Caminos de excepci&oacute;n ||
 
-
+### UC Listar _photoAlbum_ a Animal
+| Item | Descripci&oacute;n |
+|----------------------|-------------------------------------------|
+|Id caso de uso:| R004 |
+|Nombre caso de uso:| Listar photoAlbum |
+|Autor: | @Generated |
+|Actor:| Visitante |
+|Resumen:| El actor lista photoAlbum en la aplicaci&oacute;n a Animal.|
+|Precondici&oacute;n: | |
+|Curso b&aacute;sico de eventos:| 1. El actor ingresa a la aplicaci&oacute;n.|
+|                        | 2. El actor selecciona la opci&oacute;n Animal.|
+|                        | 3. La aplicaci&oacute;n muestra la informaci&oacute;n de photoAlbum asociadas a Animal.|
+|Postcondici&oacute;n:|  |
+|Caminos de excepci&oacute;n ||
 
 
 
