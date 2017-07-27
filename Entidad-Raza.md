@@ -1,8 +1,8 @@
 ## Entidad Breed - Casos de Uso
- - [Crear breed](#uc-crear-breed)
- - [Consultar breed](#uc-consultar-breed)
- - [Editar breed](#uc-editar-breed)
- - [Eliminar breed](#uc-eliminar-breed)
+ - [Crear breed](#user-content-uc-crear-breed)
+ - [Consultar breed](#user-content-uc-consultar-breed)
+ - [Editar breed](#user-content-uc-editar-breed)
+ - [Eliminar breed](#user-content-uc-eliminar-breed)
 
 
 
